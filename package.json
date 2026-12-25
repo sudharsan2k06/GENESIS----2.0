@@ -1,0 +1,14 @@
+{
+  "name": "genesis-2-website",
+  "version": "1.0.0",
+  "description": "GENESIS 2.0 tech fest website - St. Thomas College of Arts and Science, Chennai",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "UNLICENSED"
+}
