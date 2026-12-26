@@ -234,7 +234,8 @@
 </span>
 </p>
     <p class="hero__kanji" lang="ja">創造 · 挑戦 · 未来</p>
-    <h1>GENESIS <span class="hero__edition">2.0</span>
+    <h1 class="creator-trigger" id="creatorTrigger">
+  GENESIS <span class="hero__edition">2.0</span>
 </h1>
     <p class="hero__tagline">INNOVATE <i>✦</i> BEYOND THE POSSIBLE</p>
     <div class="hero__meta">
@@ -506,6 +507,40 @@
     src="assets/js/site.js"
     defer
   ></script>
-  
+  <div class="creator-overlay" id="creatorOverlay" aria-hidden="true">
+  <div class="creator-card">
+
+    <canvas id="creatorParticles"></canvas>
+
+    <button class="creator-close" id="creatorClose"
+      aria-label="Close">×</button>
+
+    <div class="creator-content">
+      <p class="creator-eyebrow">A SECRET BEHIND THE CREATION</p>
+
+      <div class="creator-symbol">創</div>
+
+      <h2>Crafted with purpose.</h2>
+
+      <p class="creator-role">DESIGNED & DEVELOPED BY</p>
+
+      <h3>Sudharsan</h3>
+
+      <a href="https://github.com/sudharsan2k06"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="creator-github">
+        ⌘ @sudharsan2k06 ↗
+      </a>
+
+      <p class="creator-footer">
+        Every creation leaves a signature.
+      </p>
+    </div>
+
+  </div>
+</div>
+</div>
+<script src="assets/js/creator-egg.js" defer></script>
 </body>
 </html>
