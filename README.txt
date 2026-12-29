@@ -52,3 +52,16 @@ STILL TO CONFIRM WITH ORGANISERS (shown with * on the Events page)
   - AI TANZŌ: individual or 2 members?
   - KAIZEN HACK: 5 hours vs 240 minutes.
   Edit these in public/assets/js/events.js and public/events.html.
+
+
+DECEMBER 2026 WEBSITE UPDATES
+  - The homepage and Events page now share the same college header.
+  - The About section displays the college crest and college name.
+  - Sponsor details and logos are maintained in public/assets/js/sponsors.js.
+    Current logo files are in public/assets/images/sponsors/.
+  - Background music is stored at public/assets/audio/genesis-ambient.mp3.
+    Visitors must press PLAY MUSIC; it does not autoplay. The music loops
+    while the current page remains open. Navigating to another page reloads
+    the player, so the visitor can press PLAY MUSIC again.
+  - To replace the music, upload a new MP3 to public/assets/audio/ and update
+    the src on the audio element in both index.html and events.html.

@@ -1,33 +1,28 @@
 /* ==========================================================
    GENESIS 2.0 — Sponsors
-   Edit this list any time after deployment (cPanel > File Manager >
-   public/assets/js/sponsors.js > Edit). Save, then refresh the site.
-
-   Each sponsor:
-     name     – company name (required)
-     tagline  – short line under the name
-     about    – description shown when the card is hovered / tapped
-     logo     – optional. Upload the image to public/assets/images/sponsors/
-                and write e.g. 'assets/images/sponsors/acme.png'.
-                Leave '' to show the Japanese number seal instead.
-     website  – optional link, e.g. 'https://example.com'
-
-   Keep the commas between entries. To hide the section, make the list [].
+   Add future sponsors here; upload their logos to assets/images/sponsors/.
    ========================================================== */
 
 window.GENESIS_SPONSORS = [
   {
-    name: 'Official Sponsor 01',
-    tagline: 'Supporting student innovation',
-    about: 'Company profile will be added when the sponsor details are confirmed.',
-    logo: '',
+    name: 'Imarticus Learning',
+    tagline: 'Learning for a changing world',
+    about: 'Imarticus Learning focuses on professional education and career-oriented learning. We are grateful for its support in inspiring students to keep learning, building and innovating.',
+    logo: 'assets/images/sponsors/imarticus-learning.webp',
     website: ''
   },
   {
-    name: 'Official Sponsor 02',
-    tagline: "Empowering tomorrow's ideas",
-    about: 'Company profile will be added when the sponsor details are confirmed.',
-    logo: '',
+    name: 'MRH Enterprises',
+    tagline: 'A valued partner in progress',
+    about: 'MRH Enterprises joins GENESIS 2.0 in celebrating curiosity, collaboration and student potential. We sincerely appreciate its support for a platform where young ideas can take shape.',
+    logo: 'assets/images/sponsors/mrh-enterprises.webp',
+    website: ''
+  },
+  {
+    name: 'Alpha Elevators',
+    tagline: 'Elevating ideas and possibilities',
+    about: 'Alpha Elevators operates in the elevator and vertical-mobility sector. We thank the team for supporting student creativity, learning and the next generation of innovators.',
+    logo: 'assets/images/sponsors/alpha-elevators.png',
     website: ''
   }
 ];

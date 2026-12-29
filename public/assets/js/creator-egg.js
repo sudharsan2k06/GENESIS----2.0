@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", () => {
     clicks++;
     clearTimeout(clickTimer);
 
-    if (clicks >= 3) {
+    if (clicks >= 7) {
       clicks = 0;
       openCreator();
     } else {

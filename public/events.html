@@ -29,17 +29,18 @@
   <div class="ambient ambient--two" aria-hidden="true"></div>
   <div class="garden-petal-layer" aria-hidden="true"></div>
 
-  <header class="topbar">
+  <header class="topbar topbar--home">
+    <div class="nav-lanterns" aria-hidden="true">
+      <span class="nav-lantern nav-lantern--left-a"><i class="paper-lantern"></i></span>
+      <span class="nav-lantern nav-lantern--left-b"><i class="paper-lantern"></i></span>
+      <span class="nav-lantern nav-lantern--right-a"><i class="paper-lantern"></i></span>
+      <span class="nav-lantern nav-lantern--right-b"><i class="paper-lantern"></i></span>
+    </div>
     <a class="identity" href="index.html" aria-label="GENESIS 2.0 home">
       <img
         class="identity__crest"
         src="assets/images/college-crest.webp"
         alt="St. Thomas College crest"
-      >
-      <img
-        class="identity__pastor"
-        src="assets/images/pastor.webp"
-        alt="College patron emblem"
       >
 
       <span class="identity__copy">
@@ -51,12 +52,22 @@
           </span>
         </em>
       </span>
+      <img
+        class="identity__pastor"
+        src="assets/images/pastor.webp"
+        alt="College patron emblem"
+      >
 
       <span class="identity__divider"></span>
       <img
         class="identity__iic"
         src="assets/images/iic-logo.webp"
         alt="Institution's Innovation Council"
+      >
+      <img
+        class="identity__iqac"
+        src="assets/images/iqac.png"
+        alt="Internal Quality Assurance Cell"
       >
     </a>
 
@@ -287,7 +298,14 @@
 </div>
 
 
-  <footer class="footer site-footer" id="contact">
+  <div class="music-control" id="musicControl">
+    <audio id="genesisMusic" src="assets/audio/genesis-ambient.mp3" preload="auto" autoplay loop></audio>
+    <button type="button" id="musicToggle" aria-label="Turn background music off" aria-pressed="false" title="Turn background music off">
+      <span class="music-control__icon" aria-hidden="true">♫</span>
+    </button>
+  </div>
+
+<footer class="footer site-footer" id="contact">
     <svg class="site-footer__wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <path class="site-footer__wave-fill" d="M0 34 C 240 6, 480 6, 720 30 C 960 54, 1200 54, 1440 22 L1440 70 L0 70 Z"/>
       <path class="site-footer__wave-line" d="M0 34 C 240 6, 480 6, 720 30 C 960 54, 1200 54, 1440 22"/>
@@ -301,8 +319,9 @@
           <img src="assets/images/college-crest.webp" alt="St. Thomas College crest" width="84" height="84">
           <div>
             <p class="site-footer__title">GENESIS 2.0</p>
-            <p class="site-footer__tagline">Innovate &bull; Beyond the Possible</p>
+            <p class="site-footer__tagline">Innovate Beyond the Possible</p>
             <p class="site-footer__dept">Department of Computer Applications</p>
+            <p class="site-footer__college">St. Thomas College of Arts &amp; Science</p>
           </div>
         </div>
 
@@ -404,5 +423,6 @@
   ></script>
   <script src="assets/js/events.js" defer>
 </script>
+  <script src="assets/js/music.js" defer></script>
 </body>
 </html>

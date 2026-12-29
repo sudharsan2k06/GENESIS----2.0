@@ -1,9 +1,3 @@
-/* ==========================================================
-   GENESIS 2.0 — Registration settings
-   Edit this file (cPanel > File Manager > Edit) to change form links or fees.
-   Set a formUrl to '' and its buttons show "Registration opens soon".
-   ========================================================== */
-
 window.GENESIS_CONFIG = {
   forms: {
     // KAIZEN HACK only.
